@@ -1,6 +1,6 @@
 {
   "name": "monkeyslegion",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "MonkeysLegion PHP 8.4 guidance and a verified-upstream bootstrap recipe.",
   "author": "Aotus",
   "license": "MIT",
@@ -12,9 +12,9 @@
       "cli"
     ],
     "minVersions": {
-      "ide": "1.3.10",
-      "agent": "1.1.8",
-      "cli": "1.1.10"
+      "ide": "1.0.0",
+      "agent": "1.0.0",
+      "cli": "1.0.0"
     },
     "starters": "starters",
     "categories": [
