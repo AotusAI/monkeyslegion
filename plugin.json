@@ -1,6 +1,6 @@
 {
   "name": "monkeyslegion",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MonkeysLegion PHP 8.4 guidance and a verified-upstream bootstrap recipe.",
   "author": "Aotus",
   "license": "MIT",
